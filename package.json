@@ -11,7 +11,10 @@
 		"dev": "vite",
 		"build": "vite build",
 		"preview": "vite preview",
-		"lint": "eslint ."
+		"lint": "eslint . --max-warnings 0",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"test:e2e": "playwright test"
 	},
 	"author": {
 		"name": "David Silva",
@@ -25,14 +28,21 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^9",
+		"@playwright/test": "^1.66.1",
+		"@testing-library/dom": "^10.4.2",
+		"@testing-library/jest-dom": "^8.0.0",
+		"@testing-library/react": "^16.3.3",
 		"@vitejs/plugin-react": "^6.2.1",
 		"eslint": "^9",
 		"eslint-plugin-react": "^7.37.5",
 		"eslint-plugin-react-hooks": "^7.1.1",
 		"globals": "^17.14.0",
-		"vite": "^8.3.7"
+		"jsdom": "^26.1.0",
+		"vite": "^8.3.7",
+		"vitest": "^4.1.0"
 	},
 	"resolutions": {
-		"minimatch": "^11.0.1"
+		"minimatch": "^11.0.1",
+		"vite": "^8.3.7"
 	}
 }
