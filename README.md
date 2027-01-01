@@ -2,7 +2,7 @@
 
 A terminal-style digital CV built with React, Redux Toolkit and Vite.
 
-Requires Node 20.19+.
+Requires Node.js 24.15 or newer in the 24.x release line.
 
 ```sh
 yarn install

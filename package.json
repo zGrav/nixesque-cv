@@ -5,7 +5,7 @@
 	"type": "module",
 	"license": "BSD-2-Clause",
 	"engines": {
-		"node": ">=20.19"
+		"node": ">=24.15 <25"
 	},
 	"scripts": {
 		"dev": "vite",
@@ -37,12 +37,11 @@
 		"eslint-plugin-react": "^7.37.5",
 		"eslint-plugin-react-hooks": "^7.1.1",
 		"globals": "^17.14.0",
-		"jsdom": "^26.1.0",
+		"jsdom": "^29.1.1",
 		"vite": "^8.3.7",
 		"vitest": "^4.1.0"
 	},
 	"resolutions": {
-		"minimatch": "^11.0.1",
 		"vite": "^8.3.7"
 	}
 }
